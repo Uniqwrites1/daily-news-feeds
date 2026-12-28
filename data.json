@@ -1,51 +1,115 @@
 {
-  "timestamp": "2026-12-27T19:27:52.762Z",
-  "generatedAt": "27/12/2026, 20:27:52",
-  "totalHeadlines": 172,
+  "timestamp": "2026-12-28T00:40:35.223Z",
+  "generatedAt": "28/12/2026, 01:40:35",
+  "totalHeadlines": 177,
   "dominantThreat": "Security News",
   "categoryCounts": {
-    "Security News": 108,
-    "Armed Conflict": 10,
-    "Law Enforcement": 28,
+    "Security News": 117,
+    "Armed Conflict": 13,
+    "Law Enforcement": 23,
+    "Military/Security Operations": 9,
     "Kidnapping": 4,
-    "Insurgency": 8,
-    "Military/Security Operations": 12,
-    "Banditry": 2
+    "Insurgency": 6,
+    "Banditry": 3,
+    "Traffic": 2
   },
   "headlines": [
+    {
+      "title": "Death by rice: Cruel spectacle of political hunger games",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0R5em43YjNqSnc0b3NsYl9OaXRyQ2xwQldia2NQRXhpVm9MS3pjUkcxVUdEVThHWHJTdHI3ZWZiTC1NZXEyd3U0OFgxb1BYMExVNEItRV9JM0FETVI5V2oxUm9oOS1VTF92cVJQV1psWm1mMjJhQ0E3TTNZOGJmTXdJM0hBOWRheVl5LUozREhqcWtWengyc1NPZ0VVYjFfYU1Ob3FXVGRaQ0JpUmtLc2lFSlRYYmd5dXc?oc=5",
+      "source": "Punch Newspapers",
+      "pubDate": "Mon, 28 Dec 2026 00:17:18 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "Nigeria's Deadly Hunger",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUHp2NlhsRkw5V3lxbVFCVGJRel9SREotWjN4NHpnTGsybVRHc1hudkVRcG1Ybkc0UHBUaWVpUHc1WGZnZmhKTWljZC1hY211X2toR1JhZnc5NVJuQVNkR1lTVnlyaWMtREU4ZFFnLXZqbW9fOW9QM2V2UVk0dzhOaHJMX3c?oc=5",
+      "source": "The Southern Examiner",
+      "pubDate": "Mon, 28 Dec 2026 00:14:47 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "Death toll in Ebonyi, Cross River, Bauchi stampedes hits 52",
+      "link": "https://www.vanguardngr.com/2026/12/death-toll-in-ebonyi-cross-river-bauchi-stampedes-hits-52/",
+      "source": "Oboh",
+      "pubDate": "Mon, 28 Dec 2026 00:03:23 +0000",
+      "category": "Security News"
+    },
+    {
+      "title": "Why we are taking cybersecurity awareness initiative to schools —MTN Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGI1RlM1aGZ1YWtoN21wOHdUZUU2clFZWVhqZFFoUGFrdTRxaklPc1JFbDMteGJHcHZoWU1wd3hBbGpJT3VaMk54YlBNUHVGVHZqYWlxRjFYYm0zaVZWOUtDVUdCM1JCeC1xOW1ETkozMTl0VllVR1JNN3U5RlpDdTl0azhRcVB4NVNnb182YVd0V3JWNi0zeFVwS1pyY1Z1VW9JSWRVcllFN0kz?oc=5",
+      "source": "Tribune Online",
+      "pubDate": "Sun, 27 Dec 2026 23:56:30 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "Two Christian Volunteer Guards Hacked to Death Defending Community From Armed Attackers in Benue, Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc2NwQzBNU3Z5dC00d2x2R0I4ODl1dDB6cGpuY0RpYjVfVDl2MWJlMklicllYeTR5VlVQSXZFbDFqTUZtRXVzSVI4aTQ2ZjJ1ZWxLT1RXSmRjTTQydmtEUkktWThUOWhwQVNyanN6aWpYMlRudWtZRDhKR2FhSnFzTFNRNWlEXzh3TE0tNEhPb05SU1FScXM0MHRuOWZKdEU5X2xITF9SWWpHSGhIMFdLLVBiS2VjVVVCZ29qT2M0bmxNalNoNmNFVVdnalgtTHpVajdwWA?oc=5",
+      "source": "Truth Nigeria",
+      "pubDate": "Sun, 27 Dec 2026 23:45:43 GMT",
+      "category": "Armed Conflict"
+    },
+    {
+      "title": "Pension: Restoring dignity, rewarding police service, securing futures",
+      "link": "https://www.vanguardngr.com/2026/12/pension-restoring-dignity-rewarding-police-service-securing-futures/",
+      "source": "Oboh",
+      "pubDate": "Sun, 27 Dec 2026 23:05:00 +0000",
+      "category": "Law Enforcement"
+    },
+    {
+      "title": "NSITF pays N404.8m to families of deceased, injured Police, Customs officers",
+      "link": "https://www.vanguardngr.com/2026/12/nsitf-pays-n404-8m-to-families-of-deceased-injured-police-customs-officers/",
+      "source": "Oboh",
+      "pubDate": "Sun, 27 Dec 2026 23:02:00 +0000",
+      "category": "Law Enforcement"
+    },
+    {
+      "title": "die in two separate road crashes in Ogun",
+      "link": "https://www.vanguardngr.com/2026/12/10-die-in-two-separate-road-crashes-in-ogun/",
+      "source": "efosataiwo@vanguardngr.com",
+      "pubDate": "Sun, 27 Dec 2026 23:00:29 +0000",
+      "category": "Traffic"
+    },
+    {
+      "title": "No president did what Tinubu is doing on security — Oshiomhole",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWWN6VGtUMGtSN2psaTdYcWljM3phYVJ5SEcwSU1JNzdFT28ybmMyVDc3YmE3TEVieUExZWFtM3h6MFhHWV9YTW1pYTNtZVBrNTNac2FpMGxCaExVcEh3MlV3eWZxanowbFZEbHF6N3BNWjRCVGI4WXZ0SEhPQ0JJbFl1VldVcGxN?oc=5",
+      "source": "Punch Newspapers",
+      "pubDate": "Sun, 27 Dec 2026 22:45:46 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "deadly accidents in 2026: Boat capsizes, air crash, others claim 122 lives",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1haYnBXRmlaQkQyMU9GOFdIclVac0lNYmRkbDZ2cE8xUDRkQmwydEwtLTdEaHV2Z28wZHVzS016S3RKWURHai0tX2tiN3ZoU0lpRnBwTGlESTFCUXVEMWZWR2VMdEJuc1MyWnA5d0NGZWhkQWh0M3NkbzM1TUlQZVhvRW1yckU?oc=5",
+      "source": "Legit.ng",
+      "pubDate": "Sun, 27 Dec 2026 22:17:39 GMT",
+      "category": "Traffic"
+    },
+    {
+      "title": "Nigeria under siege – NDC accuses Tinubu of complicity in insecurity",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaG43STl2X0NpenAtMFpFbThscmdhbS1iRU9Yb3dDZ1NzNTNHaWVwZGYyN3psOGFfUmVMd0tpQ1BMbi1uTUVNUnViOVB6TjZnS1BydVc0WmpCZkF3S250WG5zbXVBM2lPMmNwQl9NQURxYVI3MHJobU10bkU2c0lneGx1eVhyNVZ1U0o3MFBFNlYxcmdlMEFaU3JMZl9MVWZD?oc=5",
+      "source": "Daily Post Nigeria",
+      "pubDate": "Sun, 27 Dec 2026 21:55:00 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "Shema Says No Part Of Nigeria Safer Than in 2015, Blames Communities For Aiding Bandits",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPajRJRGFYSXNHOGpvSlNRMEZnM05aZXZiWTltQ01hS2psS2xCVXhQSlJDWGs2UEVwTU83NHluMElEbjNwWkRJVFhFLTdoSnJGWEgzTkstWUxYcmNOMVBXanVCUjgzdUN3anZrRGNtcWN3dll5N3BISDROWVhKN1pEcnlDN1lfWTNEcjAxaFNQUVdXNy1jbjUxbDVMdkZ5YktkMzBmb0FJU0tfX1VB?oc=5",
+      "source": "Arise News",
+      "pubDate": "Sun, 27 Dec 2026 21:21:07 GMT",
+      "category": "Banditry"
+    },
+    {
+      "title": "Stampede: ‘No large giveaway should take place without informing Police’ – IGP",
+      "link": "https://www.vanguardngr.com/2026/12/stampede-no-large-giveaway-should-take-place-without-informing-police-igp/",
+      "source": "efosataiwo@vanguardngr.com",
+      "pubDate": "Sun, 27 Dec 2026 20:29:44 +0000",
+      "category": "Law Enforcement"
+    },
     {
       "title": "Data laundering and deniable amplification: A threat to Nigeria’s 2027 elections, By Gbemisola Animasawun",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY0Uzdnp5Smx1THNUN2NYbXJwdmN4Q2RLT08xR2JNUXBuNmlZYjVsazhNT2lPRGphSGEwSlFFN28tSFJqTnBOVTk1X04ybS1OQWRwR3FRUEZuelpCTWNaX1gtNWNvdlZrejNaaEtRMUQtb0l6ZUxBTkFHNXpqVXJmdG9IY0xORjRGaHVObWFrQ2FDaWMyUUc5RmptQ3FYVFBZV2dnNTl6MHRIdHNzOVd1cWdHWjlwVkRzUEN1VmRKcW1PdWotaEJld2gxS0U5ZllKSHUxWF9LaVlUUXJHclJWRlZvM3p5MWY5?oc=5",
       "source": "Premium Times Nigeria",
       "pubDate": "Sun, 27 Dec 2026 19:11:16 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "Tinubu must answer allegations of state complicity in insecurity or vacate office – NDC",
-      "link": "https://www.vanguardngr.com/2026/12/tinubu-must-answer-allegations-of-state-complicity-in-insecurity-or-vacate-office-ndc/",
-      "source": "Emmanuel Okogba",
-      "pubDate": "Sun, 27 Dec 2026 19:01:38 +0000",
-      "category": "Security News"
-    },
-    {
-      "title": "State police must not inherit federal police abuses – Falana",
-      "link": "https://www.vanguardngr.com/2026/12/state-police-must-not-inherit-federal-police-abuses-falana/",
-      "source": "Emmanuel Okogba",
-      "pubDate": "Sun, 27 Dec 2026 18:35:12 +0000",
-      "category": "Law Enforcement"
-    },
-    {
-      "title": "Respond to questions over asset declaration, Lagos violence, APC challenges Peter Obi",
-      "link": "https://www.vanguardngr.com/2026/12/respond-to-questions-over-asset-declaration-lagos-violence-apc-challenges-peter-obi/",
-      "source": "Emmanuel Okogba",
-      "pubDate": "Sun, 27 Dec 2026 18:33:01 +0000",
-      "category": "Armed Conflict"
-    },
-    {
-      "title": "Nigeria Stampede in Ebonyi State: What We Know After a Third Deadly Holiday Crush",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV0xNY3NlX0o2NXVuRk9mUnZZelozMm1ScVVsYnNZVWcxRHV3eWYwT1pxY2ZBbWhPNWVrM01ib1IyUHctV2k0Qkd1N2hZeWc1WTczNXk0b1VUakhRU1FhMWs0MjVPRUVyWXZ1VmRDMzhaWFZzbjBhcmMzS1A4bkQxSTNNcUJfOVFJUkRTeGtMNHp1SDVzcWpjNHF5eFN0dzczTjU5VDdteUk3NWFjeG5lemZVM3dtc0VUY2c?oc=5",
-      "source": "Around Prague",
-      "pubDate": "Sun, 27 Dec 2026 18:21:52 GMT",
       "category": "Security News"
     },
     {
@@ -70,20 +134,6 @@
       "category": "Security News"
     },
     {
-      "title": "OYSIEC engages 13,905 ad-hoc staff, police to deploy 18,000 for Oyo council elections",
-      "link": "https://www.vanguardngr.com/2026/12/oysiec-engages-13905-ad-hoc-staff-police-to-deploy-18000-for-oyo-council-elections/",
-      "source": "Emmanuel Okogba",
-      "pubDate": "Sun, 27 Dec 2026 17:27:55 +0000",
-      "category": "Law Enforcement"
-    },
-    {
-      "title": "Edo police arrest woman, others over sale of child",
-      "link": "https://www.vanguardngr.com/2026/12/edo-police-arrest-woman-others-over-sale-of-child/",
-      "source": "Emmanuel Okogba",
-      "pubDate": "Sun, 27 Dec 2026 17:26:25 +0000",
-      "category": "Law Enforcement"
-    },
-    {
       "title": "No party can hold Nigeria to ransom, PDP fires at ADC",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdG5PMHFyZ3dFR3ZJTGdMSTIzeUJkb0drQ0xlTW41SUpTa3d3OEVCRFZxWVFNeS04QkZrbEM5c2VBV3FvYlRhZ2xnWnhOTmdDZDlzUHlfZ2tkX1FocW85TjdxaXg5aGpHUnBmQ0JyNVE1YVAzTUd5MFJ0SWFoSWxBYkVUNWZDSFNXYkVLcHFtQmhSdlE0Qmg4M0R30gGfAUFVX3lxTE1KRFpXVlNma005V2xtdHJHNEdJLUlOWWhlTDRNdzBiUElrZzNiTEJKTFM3dG1EYVlxUzlySktoT19YWERnaC1TSjgxM0lIdDNPT1B4ZV9rSG44Rmh4NENtN0NtSS1jajhiMFFBczZZUU4wdjFSaERpbGNyTnJoX1FhelNsdnJIUXNLc1pwVTR6MGx3Rk5VWmFkLWZJVTdfUQ?oc=5",
       "source": "Vanguard News",
@@ -91,25 +141,11 @@
       "category": "Kidnapping"
     },
     {
-      "title": "What Police now want churches, philanthropists to do before public giveaways",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0d1WDgzeEUtaXRadDNPX29hRXhrVi1XNG8zN2Y4SmZtUlpTUWkwTXZVelBESUJtUmMtSlA4dS13WTZZS0gwaTJvUHlDUk5kc1JJV0dDa24zWElfVVBxdHQwVHdxejVLakUzbkhXeHV6WHY2UVBfVmQ3Q0ZNVFlFOFoyLUFjMFR5R3JPMElMbHdDc2hVV19jVDhORFdMa3JMM0otWVR0b3h6MWhyck5kb2RpMA?oc=5",
+      "title": "Ebonyi stampede: 11 dead, 11 hospitalised as third Christmas tragedy hits Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVNxakU1M0lGZHM5SXVtZ0xNNlQxVDI0dC1VWWo3amxmV2RNQlk5YzlUX2kzSWZFLWpDaDVZMUhSR21jTEI2cUZDTXp2TmRubFRCRFZvNmx5clhQajR6NVdCZkR5LWFuZjBtNnlodDlNYldwWXl5c2lzLUxha3RBNTlYRUhRVUlSMExlNG1tOV8tMk9oN25qSlBkbkRnSFZWSm9CZmZQNFZGTW4tYUJHdHJ2TTNGTHA0?oc=5",
       "source": "PM News Nigeria",
-      "pubDate": "Sun, 27 Dec 2026 16:33:14 GMT",
-      "category": "Law Enforcement"
-    },
-    {
-      "title": "US military support critical to Nigeria’s war against terrorism, says Defence Minister",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTC1RU3JTaEE1RzQzaUpmY01TM29hMDNZVnlZdWdLQ3JTcndsZ3ZVRWUtTzNFX2E0MVlmVkZ3dHlQajEzZTA4eUFLOUNLUFhxMk13QnIybjd6UzQwc3JkaG5uM05pQXVQblhaWnFqcTlCZTFfQWxaRW43emNQTFhnMGtZeUw4YWhicHVVVThFNlJJSFgyX2czTWdJUHkyY3UtTm12dE40aVVxSlVidXhPQmd4dDdxRGhqUWFXTTJ3?oc=5",
-      "source": "the authority news",
-      "pubDate": "Sun, 27 Dec 2026 16:30:08 GMT",
-      "category": "Insurgency"
-    },
-    {
-      "title": "Rivers police warn palliative distributors over stampedes",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZDRnU0FFU3dqRkhESWRHRTQya2tUZDhrb1czRm5HYnJxSFNvTTM2SGhlaVRsUHJqX1k5aHA1bVJMaDZlZFlXankwYVBQVU9nTU9MdGhPdktEVmtBSmVnbDcwVXhKOVA4eEJYSkUyM0ZNbTd3RzQyUTBZdEZ0ZnMwam9HYkNDOWVZRnUtUUpVQ2h1cHBNQTJZS05LOEtQZw?oc=5",
-      "source": "The Guardian Nigeria News",
-      "pubDate": "Sun, 27 Dec 2026 16:22:31 GMT",
-      "category": "Law Enforcement"
+      "pubDate": "Sun, 27 Dec 2026 14:38:17 GMT",
+      "category": "Security News"
     },
     {
       "title": "Ekpeye Leaders Laud PINL, Tantita on Jobs Creation, Improved Security",
@@ -126,25 +162,11 @@
       "category": "Law Enforcement"
     },
     {
-      "title": "Atiku Visits Emir of Minna, Pledges Security, Expansion of Derivation to Solid Minerals",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1pnY2NzUDVsdV9jT3ExVHhCd082WTUxeWNHMW9uTnpnMHVWOGJwbEQ0SE5fNUR0VzJLQk4zeFg5UFM1alluLTluczFkdkdVSjN5Z291RWZVTVIzVEpZSFc1WWktUE1OTGp1aGU4SjlJbWducnBiZmJfbXJGdVl5UXljZnQ5a3FnVG9zaUpxcWx1RldGUXZTamlDWWNBUVJMTm5PYmtVRHN2MzdOQkE?oc=5",
-      "source": "TVC News",
-      "pubDate": "Sun, 27 Dec 2026 13:25:00 GMT",
-      "category": "Security News"
-    },
-    {
       "title": "Police Urge Event Organisers to Prevent Deadly Stampedes",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVTcwenpxZk5Va29oZTh6WFkxWmsxYnlwYTVFcVRCcXpwMEdjSm0xSm1ob0dxY2EyVjRROGNHbFctemVGM3VyYVZwbzRGbGNpX3R1dWNObDg5WDFJbGxvVG9TcndiaC1KT2UtWnRMdF9wNzFOdjhMa2dZOWVPRkRkTVdB?oc=5",
       "source": "Voice of Nigeria",
       "pubDate": "Sun, 27 Dec 2026 13:11:27 GMT",
       "category": "Law Enforcement"
-    },
-    {
-      "title": "Christmas charity gatherings in Nigeria leave dozens dead",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1adVUtRW1RSE5iVGYzclNlZjY5bGx3VGtBNDBQT05tTGpZdGh2WlQtWHl5TEJrX2hiZVZIX2VNTmFWSGRWTHJ6b2RWZFFTYmlmZ0lSbQ?oc=5",
-      "source": "AzerNews",
-      "pubDate": "Sun, 27 Dec 2026 12:35:00 GMT",
-      "category": "Security News"
     },
     {
       "title": "Police Chief Assures Officer of Support after Wife’s Death",
@@ -168,17 +190,17 @@
       "category": "Security News"
     },
     {
-      "title": "DW News. . A stampede killed least 20 people and injured several others in the northern Nigerian state of Bauchi. According to local police, huge crowds had gathered at the Government House for an annual Christmas event, where gifts were to be distributed. The incident is under investigation. #dwnews",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNWlDTkFWM29yN0pxYy04SHB4TDBQMEJzdlV1UXdCbVU2VGdlS2taMW5hRU1YZDNrRUpoTXlvZVh4UTlzMHlqSmplWUZVTDNkbnlXS0tiQ0FCM3pwd1NzaHZ2MVdSZllKb1VLNkNfSWItaVA1MUF3RFpzY3I1RmhoU2NHZnM3VnZjQm1PcXU5M2VHbXBUX05vVHo3ODB3ZG91OUZROWZveUkwNENqS2lDLVlpREVneWV3cGxYRFRVUWRIWUVfQjhIOHNJQ0dhS3kyZVZLVFdGVDdlaVJsM0VRQVhR?oc=5",
-      "source": "Facebook",
-      "pubDate": "Sun, 27 Dec 2026 09:45:21 GMT",
-      "category": "Law Enforcement"
+      "title": "More than 50 people killed in three crushes in Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMW5SeHRiSFlpdUhqQV9KWE9MSnJERjFlZEdoUzN0YTFIS2xxeDBpRXdBWEZzblMwbEFELXhVV0tDSWdCVFRydURLRlJoZGZHVWRvQXB6eUVHQ0c2YU1lUldoZWxjemZQQjAzQnNHWGpVMVFmaWJ2THlzR3FQYnBqVmJuRVprcjdp?oc=5",
+      "source": "Sky News",
+      "pubDate": "Sun, 27 Dec 2026 10:18:10 GMT",
+      "category": "Security News"
     },
     {
-      "title": "Four Political Incidents, Four Police Responses: Is Nigeria Policing Election Violence Equally?",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUFJZQXRtVTk5UFBBdWVZQVRiWjAzOHF0WmtNQzZuSFZZck1KVzRoWlh2M3pYUnlEU0tqODkxOUtmQkM2dUhURkJfRTRhODNQV21mSkZLY2lqcjhWOHBJaVZvNnAxY3dZWl9CQzcxa2x0SVpnSFpRZ1RucnhTTFRXWFk2dk5mbWdFN1RiM3U5LWhJZFpQMVVqamVGRGdnNERiOEpHYmFSMkQxSTV3VmNBSllUMnk?oc=5",
-      "source": "Development Diaries",
-      "pubDate": "Sun, 27 Dec 2026 08:47:04 GMT",
+      "title": "Unemployed, angry youths easily recruited for violence, Police, NCWS warn",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXpfRkoyM0JxRlNGbS1SQ1NEMENDam1TeXp0ak44dURISDV3MWRySmZRWTFTVF8xRE5sWkxlSFFnNnZxdWxSLUZfRVpnZkxHckdBOTlON3dSbzlXaHdZdFB5M2JvdGZOam04bUl2LXRxSDZWT0hqUG0yUkQwcHdqS3M5R1ZfLURob3BGSTc2N3NvNVlXN3oxaXRIWGJUaWgtcHc4?oc=5",
+      "source": "The Guardian Nigeria News",
+      "pubDate": "Sun, 27 Dec 2026 09:59:06 GMT",
       "category": "Armed Conflict"
     },
     {
@@ -196,11 +218,25 @@
       "category": "Security News"
     },
     {
+      "title": "Two Nigerian Female Army Officers Clinch Top Honours in Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjk2RUV2Ni1WZ0VVdG9Mc3Y1cW5IaXJHZkJ6dlY4QkVPQkpIUjJ0UmpPQlRJQ3VabkZqbUt4RUlnZDFrREcweS1mYm85WjlfaUxmdnMwdkUxejhPYzJPZVIzTFJzV3dxT1AyVHFVMG5PVlotZkV3UFMtQ3BtclNybWdjMlRMN0xV?oc=5",
+      "source": "Voice of Nigeria",
+      "pubDate": "Sun, 27 Dec 2026 07:59:20 GMT",
+      "category": "Security News"
+    },
+    {
       "title": "Security operatives rescue four kidnapped girls in Kogi",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3ROSGU3eDljWTBwY1hvakNFWU5BdnkzOC1mV05fR09ad1pZQ1kzQ3RNdEM4VmxZeDNwVlFwUTFkNUVNcjVScXcwdjliRXM1UVdXa2ozRWs1NVc0QlM5dXBLWS1YcWJmTGV2ZUJYa01FX3VXbV9wdDlEZ2YtUlNFUVd6OXBQeW8?oc=5",
       "source": "Punch Newspapers",
       "pubDate": "Sun, 27 Dec 2026 07:58:26 GMT",
       "category": "Kidnapping"
+    },
+    {
+      "title": "At least 20 women killed in second Nigeria holiday stampede",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMWducnVZX3d2cmpUeWJ2SzRSZVJ3bHFmcVg5c0RnLVpCTVR6aGVMNnJMa3Y2SUdJMzNIaTVPQWRPMEJuVDMyQkZ3djlDZ0ZBZnZBZzc0Zm84ZEJrRHo0X05IcTc3Z1FJWGxjekhaQkNrUHQxUlFTcG5GNEIzX2dCdkMyck9SMnppUnNjbzRNeFVKYWJuaEJ4TlRKR0tMeEnSAaQBQVVfeXFMTUsyTk1HcDI5SW9rUTRMQVhPazUtMjVzSXhKUHlVTnNEQm04bnFZOFl0V2NCV19QajBzVkt0Rm5kbzVOc0x5WjA5eHpzc1RYbjVxSE1ZckVoQWxUZXdFNHo0TWMwTXRFRnRScHMtbHA4UkVjc0M2RzYyLXpwakhBdWtYdXp0dGtVNW9Rb3E4bVcxQUozWmp5dmdGOTRvRnZtZG8xM20?oc=5",
+      "source": "Africanews",
+      "pubDate": "Sun, 27 Dec 2026 06:51:18 GMT",
+      "category": "Security News"
     },
     {
       "title": "US intelligence, technology strengthen Nigeria’s war against ISIS – Defence Minister",
@@ -222,13 +258,6 @@
       "source": "The Nation Newspaper",
       "pubDate": "Sun, 27 Dec 2026 01:36:00 GMT",
       "category": "Insurgency"
-    },
-    {
-      "title": "women killed in second Nigeria stampede during Christmas food distribution, officials say",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUFhONlU1TDdEMkQ3TkgwcTNaWC1BR2FSR3E3VjU5N1Y2aEpMNkZQcXVuRG9wcFVaVFN0Tk5GbWRqcEd5UTBLVUdjbC1mbGlGMlppY2NjVVpRRlZzRWZ0eURqUWhPa1ZNSmlKOVB1STh5TFhNVWpScWRLZEtkUkx6eVQ5alp0OFhGWjZUbEhYdm1YdEtlVjA4?oc=5",
-      "source": "Gulf Coast News and Weather",
-      "pubDate": "Sun, 27 Dec 2026 01:35:00 GMT",
-      "category": "Security News"
     },
     {
       "title": "Buni Commends Tinubu Over Measures to Strengthen Nigeria-Niger Border Security Amid Influx of Mahamid Arabs",
@@ -294,6 +323,13 @@
       "category": "Security News"
     },
     {
+      "title": "women killed in second Nigeria stampede during Christmas food distribution - ABC News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPek9LQ1VCQVY3cnB5SEJ0RGRFNTl4QU1TRFFsVXBYNUs5bDRJM19IeFBJMm5BV2swS1FmWGtsdU1UdDBfdWs3QnZGSWlxNTJqR25UTHFPNjUtdkVMWnJZbkRfOV9PUnQ4RHJLTTBEcHFNczVGT2tFRndPSTgwc0NidXc0cDNtZnZoN1ZtbHhQV1JSMmh6OS1Pc09uUkw2bHVhX0R2OXltMm4tV2lIOEJzT3ZTQXDSAboBQVVfeXFMTWU1NGhoRWRqT2lPTGVPV3ItQTZSWU1sOUZnNUEzOV9kOW14NkF6VnJ2ZHZwdEluamR1c0dzWVBPM3hCRzdKa1k4Nng0amh1Tkc2UFViQ2FwdXg4aS1zZXl6WG15Q0RGMDRJOUlLalBKSFVMT1kzMmhXRERrQk1DRlJxTnM0dHdqNkk4SFhhdEpQRDFqeGVraG9JMVZmVG5EM0JSYXdYMDgyUU9kZVQ2S1o0aFgwX1Brck9B?oc=5",
+      "source": "Breaking News, Latest News and Videos",
+      "pubDate": "Sat, 26 Dec 2026 17:08:07 GMT",
+      "category": "Security News"
+    },
+    {
       "title": "Military Chiefs Urge National Unity, Patriotism To Overcome Nigeria’s Security Challenges",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV01SU3hvRlZBc1dfbV83cXZjNVNmeVdsOVVMbWpjUmxfNW95b2RBRkR6Q0lkTGVGb0VUNVZuck13NGVmTE9RcEtiMHVuZlU2UHlZOWtNWDBsX2VaWnFqejFvSTVxLWZHUXRPWHoyUUhyOE9lT3ZuWjdDLVZnMXJJcEU1V3JDU01qZzJuVmZIX2FUYjJrY1FBQVB3NVZmS3ExMWtzQXlXRTI?oc=5",
       "source": "AIT LIVE",
@@ -322,45 +358,10 @@
       "category": "Security News"
     },
     {
-      "title": "Nigeria: Christmas Day stampede leaves many dead",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON1NoRHdHaGJleGZDS290VzVrN216MVJEN2xVcExrSXpfS3VPNVJhMnRlYUVwdTVMWXpHN3AxX043U3RiRjFOVTRtRzdVMEM4ZVZzdTdUZjVUa3M0Z0huSjk1WGh1S3oyT1EtQjUxaEhpZWI3ai0xbk1JMTA0TkFCNGlaT3h4YUXSAYcBQVVfeXFMUEM2Tjg2OXA1NDhlVW5DZUx0Q3I4T3dQVmt6OGg0LWJGeml6Q3djQ3JXd2hmQ1FQVFhkSUROazAxUXZBX3NaM1JCUzc0a0RHSDU5eGhJcWt5NFN4cWZWVldFMVBaSjFCQy03dHFnR2RUZWw5X0FYODRPU2ZhR1RHTHJ3WGpjN3Q0?oc=5",
-      "source": "DW.com",
-      "pubDate": "Sat, 26 Dec 2026 15:03:11 GMT",
-      "category": "Security News"
-    },
-    {
       "title": "Bauchi Christmas Stampede: Several Feared Dead, Scores Injured at Govt House",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhbkFXSXE0X19QeHNsRjRrWEpkN1lqWWZZZndqSnBVbGhRc1NvREYzZ0NSd2cwdnV0SXA1czJackxSNG9oWTExaXN5TDViVzlPYTBiUjZuQmo1Vjk2V1ltT2hYa1BQZjRWYUVYU3hncVhVanJTQVU1MG5rUUhDMVU?oc=5",
       "source": "Nigerian Eye",
       "pubDate": "Sat, 26 Dec 2026 13:01:00 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "I'll Unite Nigeria, Bring Love And Security If Elected – Peter Obi Woos Kano Residents",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUROSHZGUnhmZ1dGcUQ0dGgtZ0FCTzNXX0ttRlIteEdkSllkOVlaRUxKcThwSkk2QjZBVjEwdXVrSFRFUVZDelZJVkNjQkJ1bmVsR3I4RzhZXzQySFBUSm10VFFCLWxELUswOXdMU2JsTVVpRjg3N0xMd3U1bGhsR2lsVVUxR0NPMnM3V3I0T0ZMaDdLTGpQRDQ5Q0QtUDJhc2Yxb0hOVzN2d9IBrwFBVV95cUxPc0JmUHM1OWM1SXUwVmcyZVd5bXFqaXdoRUo3S2FDT25XN0JDbUdXc05uVkFlTkZIbW5YUTVDb0pUXzhsLXZqN3g2TlF2Q0RMUzFRdUZRZlZRdDJ4cDJSNmFEU25VV0JseHZSM3ZWT011ckdzSk1JaTRQQU5neWZvTlk0bkJzdE1WbmVnaDZwcGhsZmxnWnExdkJLd202UlZTVU1yd2xOaTRTTmExLU5N?oc=5",
-      "source": "Nigerian Voice",
-      "pubDate": "Sat, 26 Dec 2026 12:17:00 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "Obi, Kwankwaso Promise Unity, Security, Economic Revival as They Woo Kano Voters",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3c2Jwc0I2RU5DTmV3cUtWZXNTZUpzTkZ2ajRqVzc4eHZPaXhlTG1FS0hFVHhjUldZbV92YU83Y2hvcmFKa29TaWNvZVp1bUtKWm1pbGctTnFOSVY1RmcyNWMtWGtCdmloNUxCcUZyLVBtV3ZCUFNsRy01MVlNdw?oc=5",
-      "source": "Nigerian Eye",
-      "pubDate": "Sat, 26 Dec 2026 11:20:00 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "US Aid Restrictions Could Worsen Insecurity in Nigeria, Defence Minister Warns",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zSWhmM2NPR19wR1RiQVNxemN3ZHpOTGZBRWdrY19qMWJKQXpiUzBqWEdjQXBJZ3BXZ1pyRVpUNU53NmdoeDY4SV9SUVZIczZVUXpvdnZjYmhKT2JWWWI2ZXNEenlXckQzY3J2c2tPbzg5cnpBa2lCY1hZYWRBdw?oc=5",
-      "source": "Nigerian Eye",
-      "pubDate": "Sat, 26 Dec 2026 09:02:00 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "Yuletide: peaceful celebrations nationwide amid tight security",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3VENDVONTFHdUs5YnBIS2JKN0ZBWDR5YkZvaDZtcjdZd1NjTE43NUN5RE96R2xRVVRGMzBkMzNzQ2NaS196ejVVMHo0QVdSU21uaWx6al83UW01bDR5aFJ5bFR3cU9QTjBpY0tPNnVjMWc1UnMzZzQ3Ry1xb1pSUkVSd0FUdlpqS0pxeWN5dHhSWTY3NkZr0gGcAUFVX3lxTE1ISHVyd25RdkZNT1o3ck9oc2w5c3c3R2F0Y29vYkVxUDhQQkFranI4MlJSdTZiOVNSTW1oZ3pOQW83SWgzVFR4SFNZTVd5cjd1c0xWR0lQY0xkLWJSWm8taFlObWxpMEswa0RKSzdmYnVkV2pCZ2EzLTN3Zi14MUNLVEVOdjNzVUdvMWN6eWF6ZXY4ajZlTVZ3R0stbw?oc=5",
-      "source": "The Nation Newspaper",
-      "pubDate": "Sat, 26 Dec 2026 08:57:14 GMT",
       "category": "Security News"
     }
   ]
