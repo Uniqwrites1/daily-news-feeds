@@ -1,65 +1,149 @@
 {
-  "timestamp": "2027-01-02T05:10:11.183Z",
-  "generatedAt": "02/01/2027, 06:10:11",
-  "totalHeadlines": 165,
+  "timestamp": "2027-01-02T13:10:52.589Z",
+  "generatedAt": "02/01/2027, 14:10:52",
+  "totalHeadlines": 163,
   "dominantThreat": "Security News",
   "categoryCounts": {
-    "Security News": 110,
-    "Military/Security Operations": 11,
+    "Security News": 105,
     "Banditry": 1,
-    "Armed Conflict": 17,
-    "Law Enforcement": 18,
+    "Armed Conflict": 16,
+    "Military/Security Operations": 14,
+    "Law Enforcement": 19,
     "Traffic": 4,
     "Insurgency": 4
   },
   "headlines": [
     {
+      "title": "US strikes in Iran: What is the ‘Mother of All Bombs’?",
+      "link": "https://www.vanguardngr.com/2027/01/us-strikes-in-iran-what-is-the-mother-of-all-bombs/",
+      "source": "Ayobami",
+      "pubDate": "Sat, 02 Jan 2027 12:13:41 +0000",
+      "category": "Security News"
+    },
+    {
+      "title": "Ways Renewed US-Iran Conflict May Affect Nigeria’s Economy",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLWtoT3pRR2NIeUNnYWp1M0l1Z0xKUE9kZ3Q5TXNuTmxBM3ZOSHFvRF81aUtxcG9NOXB1Q0FaNlpiZkVMNXdCVmNqNzYybFJvMTIwb0w0MlVWWHY0bHBXbV82M21kbG1rS1RsOHNTbFdtN1BnWTkyVE1sb3VYdjBETUxLaVJFNDI0Vzlr?oc=5",
+      "source": "LEADERSHIP Newspapers",
+      "pubDate": "Sat, 02 Jan 2027 11:35:31 GMT",
+      "category": "Armed Conflict"
+    },
+    {
+      "title": "Beyond State Policing: The future of Nigeria’s private security industry",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVZISU02NHZXVDRKUy11MzBWY1lYdjdxZDhXaXRHbFh3QzlidHd1aUpHZlJBLUR0cjI0YWprLTN4WjZSbDVoYlYzckJHSjlOVkJZalh6VnRIRHZoaUpiYjVRVmZRT0xNbm9iM3Z5ckF2VHFaUmY4Q2xlcnhFQ2M0RXozeEpUMXBYbzFRUGdSclJPZmJrQ3FwRjRrMlNUSWlRdGZ0cFJZTXVZd3JMWjBv?oc=5",
+      "source": "THISDAYLIVE",
+      "pubDate": "Sat, 02 Jan 2027 11:07:01 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "Army, DSS Strengthen Security Partnership In Oyo",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XQVZmbERaRjZXaWV4TFVib1Jnenh0WEE4RVFtdjFnM1gxeVNkWHN3dWJ6X3JiaDB2SzdMbE91R0ZLY0poMFV6MEc1M1pVM0VlOUFZVEJjX2lFV2xkU3lNbURScUk0VXBudG5ZenlaeWFqTHVFVkE?oc=5",
+      "source": "Voice of Nigeria",
+      "pubDate": "Sat, 02 Jan 2027 10:59:03 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "UAE condemns ‘unprovoked’ Iranian attacks after 1 killed in renewed strikes",
+      "link": "https://www.vanguardngr.com/2027/01/uae-condemns-unprovoked-iranian-attacks-after-1-killed-in-renewed-strikes/",
+      "source": "Akinbayo Wahab",
+      "pubDate": "Sat, 02 Jan 2027 10:58:33 +0000",
+      "category": "Armed Conflict"
+    },
+    {
+      "title": "Military Pensions Board Pledges Better Veterans’ Welfare in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEdzdGN0S21iUThzaUlmanRVUHJ1ci05N1V1NFBPcVVLLXJHdjhkTXFLYlF0RlkwT0ZvSkd2TlYzbTMtTUpLQXA0Ri1jRk5GUkZ0M3J0SEZ5cVduYUhxdkZRVXVzMFlyQUhWZ2ZTR0ZCLTVjUm1VU2hyX01zZTFPSWFaWmRnRDF5Mlpz?oc=5",
+      "source": "Voice of Nigeria",
+      "pubDate": "Sat, 02 Jan 2027 10:41:24 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "Kwara CAN Chairman Warns Against Election Violence",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPSkcwekNDdmloUTdCZ2syVkw0OUlDOGNrdGdhSGdXT2I3eFlaZDNWQXNwT0YwZU1UR2gxS01DcHhQNUtpWF9jZ0ZaUHl4NzhPeWVQMnBST1R1QkZzU1g5MjlBRnVsVThDNUtYQ1dFNVJWcGJwOVpISHl3?oc=5",
+      "source": "Voice of Nigeria",
+      "pubDate": "Sat, 02 Jan 2027 10:21:09 GMT",
+      "category": "Armed Conflict"
+    },
+    {
+      "title": "Approach Elections Prayerfully, Shun Violence, Pastor Oladele Urges Nigerians",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa3d2cUpPQWppQVdiYnhuOUs4emVwMGlVTWtvQ1hic3FfcV9PampNMEZSLVRfSXhCbG5zSHBDbXc4c0pPbXlCWUpTWmI5am9TaEU2YzZRUzcza1Nhb2NxeUhDX05JRFFneXcwcWQ4cXVHLUF5THRadjI0RWdYRW82dnVMU2hoVGtvZjJhZzhMSHd4cVBwbDZHeVlfcDNMY3dLT3VxM09tNA?oc=5",
+      "source": "TVC News",
+      "pubDate": "Sat, 02 Jan 2027 10:00:00 GMT",
+      "category": "Armed Conflict"
+    },
+    {
+      "title": "United Nigeria Airlines Records Bird Strike, Other Incidents Disrupting Operation of Three Aircraft",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlFIV1dyYVhXV3ZEcHl5elp4NkpuS2V1ZGtYdjFpWXAzdXZOMDhhZjBWQldWbkhTZjdhOFFrTFViR3BLUTA5UVlTYUxmTU5hNHhRVEM5ai1RU1dqc0Y5RGZJX21fNEYyUnZKQVYxdDV1SjR6ZGI2RTVxR2VyVkVBaUFfbThyeFJFZkdZQS1VU1ZxeHVCX1BIWXBOS0I4OE1Md3I3NkNvNGlzWG16Q1UzQTd4SkVHQ0VzOVZkSVl1akRlVHY2ZXJkTXVQZWJLN3NZNW1zZg?oc=5",
+      "source": "THISDAYLIVE",
+      "pubDate": "Sat, 02 Jan 2027 09:27:48 GMT",
+      "category": "Military/Security Operations"
+    },
+    {
+      "title": "Police deploy security ahead of Remi Tinubu’s visit to Lafia",
+      "link": "https://www.vanguardngr.com/2027/01/police-deploy-security-ahead-of-remi-tinubus-visit-to-lafia/",
+      "source": "Nwafor",
+      "pubDate": "Sat, 02 Jan 2027 09:07:21 +0000",
+      "category": "Law Enforcement"
+    },
+    {
+      "title": "Owerri XEJet Crash: Sister urged Amina to cancel flight over aircraft’s technical fault",
+      "link": "https://www.vanguardngr.com/2027/01/owerri-crash-sister-urged-amina-to-cancel-flight-over-aircraft-fault/",
+      "source": "Enitan",
+      "pubDate": "Sat, 02 Jan 2027 08:23:32 +0000",
+      "category": "Traffic"
+    },
+    {
+      "title": "US-Israel strikes on Iran trigger fresh regional attacks",
+      "link": "https://www.vanguardngr.com/2027/01/us-israel-strikes-on-iran-trigger-fresh-regional-attacks/",
+      "source": "Ayobami",
+      "pubDate": "Sat, 02 Jan 2027 08:19:20 +0000",
+      "category": "Armed Conflict"
+    },
+    {
+      "title": "State Security: Has Ex-IGP Adamu Suddenly Forgotten the Role of State Governors?",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXZzX0hGREFPQXNEemQzZHR5XzJZTE1EbXVSNkV0dmlUNDZqZVdiZTEwd2dEeVJ3aEtPTF9lOEV1Qm1XeGczNmJnZWZ3MXZzOV9JZzJXSGY5UjBSV1V2Wi1QbmdKZnRpb0RqUktnRVhtX2J1NTdnZ3djREFNRlUwR1ZxUFN1b2Mxd25DZGFtWXdpODU1WTJVWVJOd0RYdi1xRnNoTW9LZGFJQ05URWZIUjBYMnk?oc=5",
+      "source": "nasarawaeye.com",
+      "pubDate": "Sat, 02 Jan 2027 07:44:45 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "The real cost and risk of Nigeria’s new state police",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdE1aV3FZTzBQSktlX2ZYLVFyUWxvZkpKX2ttV2JPcEdnblZEVUtMNGx6dEJiTVliZ3hPaUYzV2g0NVZNUldIS0xxU0hpWXVUZTMyZ3dmVnVoSk9sYVBGdmZTaC1HVzZQaTEtanVhYUhoM2ZxTi1KektFZkIxckhxQ1ZWbjhDTVBWemtLMFdLLXpqUQ?oc=5",
+      "source": "Nairametrics",
+      "pubDate": "Sat, 02 Jan 2027 07:30:22 GMT",
+      "category": "Law Enforcement"
+    },
+    {
+      "title": "Army, Security Agencies Intensify Patrols to Secure New Year Celebrations Across Plateau",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLU5NUVFnWm8zcXBDSzd3MVFhcGhxTzJIbENyQ25lbGhoaFFRNERhSUFvVHVxb3hySjZTbmwtODlaNm9tamIxVzJneVFnNnl1NnVzYldoSGU2cWhuMGRzM2c5ZmI5VE5JcnpaX0k4MEVHTTJTdV9oSHpjR0hEcnIxTFo3QTNDWldLY1A5WVdVa0NVTjJYRElLUWo4MFN3Y3NaTG5hOXdSRmxENERObEw0WEdqLWlWdk4tVDRfQmNQREFkaVNmWWpiMWRWX0k?oc=5",
+      "source": "ZAgazola",
+      "pubDate": "Sat, 02 Jan 2027 07:24:32 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "Over 80% of Nigeria’s Detty December shortlet traffic is local, not diaspora – Ghecs CEO",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR3RweGtJc24wR2NNa08taXRpMnJkN1dNeVU0NGcwWHIxS1JzNWhmYWdqVFVqc2RNa3VXZjRQU0Jka2VDZ3JEV3U5cEhDY0kzeXdYcDhteXZ1MDBWU3hWUkJKMW9mbWVIb0lnY2diWHlDdl9SNlpwdkpPWlVZTXRKR0V4QVlkbDI4OE56NG1DVmxUNGZMN1c5U2p2c2hyU2ZXVHpmQlY4MXZQcktGWXhMcEJtMVRlS213Vm5NUg?oc=5",
+      "source": "Nairametrics",
+      "pubDate": "Sat, 02 Jan 2027 07:16:22 GMT",
+      "category": "Traffic"
+    },
+    {
+      "title": "The Mahmid Arab: Nigeria’s Test of Border Security and State Responsibility",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGwzVHNUT2RzSXMyU0w2dTJNd2J4SS10ZmJiU0lUMUJIZ1BYSEg5alVram53MmdFUXltZk5WcnRzMTZtUkFNRV94dXFnbXpjSnY4NVVZTGhSUERHdEs0a1cySWlFdERPUkJxU3FnVHFtRVMyZV9IaDFiQkNLdHFSdnp5TV9qdC1NRUx5a3JTTGtKTTVfbF9LYlhCT1k2V0lvM2lJeXZmN0VTYXNVeFBEUQ?oc=5",
+      "source": "PM News Nigeria",
+      "pubDate": "Sat, 02 Jan 2027 06:58:46 GMT",
+      "category": "Security News"
+    },
+    {
+      "title": "The Security Challenges Nigeria Must Confront",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tZVFwYWNmX004Rm5haGppR20zT2JRTnE0WWR5MnIxZmgzUnJwUzdXV3lfd1BVWEZsamRHYmpsa3BWcjFXUGVtVFRmN3FNQnBqbE95MjNsZmtuM3JSVmVwajN2OVpmNFBRQnJnWlNtUE92NWRIRHZQV2RaTXAyNjA?oc=5",
+      "source": "Independent Newspaper Nigeria",
+      "pubDate": "Sat, 02 Jan 2027 05:41:47 GMT",
+      "category": "Security News"
+    },
+    {
       "title": "Attacks and mass abductions that shook Nigeria in 2026",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOF9RdDhFWlFVVm1TNG9URlFWUk9LWklvb1luVWhDeFVoR3J5MnRDdFBLbEx2UG5kYXlXNkVXdGNDT0lBRmpnQXR4cWVpRkU1NkVJbGJJclNqVFZydzh6UHBZV3dhQ2NEZDJieDRCUTM2dVQ5elJRSzlNRXF5S2ZXbHN1eXRKUEg3X29HN2Nn?oc=5",
       "source": "The ICIR",
       "pubDate": "Sat, 02 Jan 2027 04:30:10 GMT",
-      "category": "Armed Conflict"
-    },
-    {
-      "title": "US, Israel launch heavy bombardment of Iran",
-      "link": "https://www.vanguardngr.com/2027/01/us-israel-launch-heavy-bombardment-of-iran/",
-      "source": "Oboh",
-      "pubDate": "Sat, 02 Jan 2027 04:01:49 +0000",
-      "category": "Security News"
-    },
-    {
-      "title": "Nigeria faces rising childbirth deaths amid spousal consent delays",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSU5jS09CeG5mQnp0enJ3a0JpSEVDWFpFMmNvN1pDRmVMdEMzUjR5TEF2TkFFRWUwY1Zub3JEaVRqbkIzbmpfZS1BNWJxSjQ1SUJHX2M1TG5udm1FTHk5V3BIRVJOeDFwVndnd0g1LV8zbXhWdktHU0FJTUdOSFhwazUxYTZTdU94dklCQU5B?oc=5",
-      "source": "The Sun Nigeria",
-      "pubDate": "Sat, 02 Jan 2027 01:39:51 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "UK Temporarily Withdraws Diplomatic Staff From Iran Over Security Concerns",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkdCYXpzQVRBdmN2Qkw4Q3lrVnR1cU81d01VUkd3ZmhpaGo3Wi1lMm9tQUtiLUp1VmhMamtoUFJkSlJzY3VFbTdaY1NCQVA3RDh0MkxFSnl6Y3lYQ2NsWHpwZHU3bGZMZ3NtdUR2aHFBNDRkNlYteDMxV1A2OFYyUm5SdWF2SjcwWFdnTmVjR09zaFBLendiRVNaajZvc2M?oc=5",
-      "source": "TVC News",
-      "pubDate": "Sat, 02 Jan 2027 01:35:00 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "Politics of violence: Nigeria has become laughingstock before international community – Archbishop Yahaya",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVNlS3d0cmVIYktOQ3FSZjlWMVhPY2M2ejB4MEdlVVVwSUhqUldNSm9ocDZiZzlJbFA0bVlkWEdVRmJ1d0c3cjMxM2lqb0VVdUowN3RZRVNwbXVrVWx2eTBTYnU5YnFLZG4zNUNSdmxIaDcweTFPYVlZZi0zRXNNbWI1Q2swQkVqMEd1cmhTQ0RXNGZBVWFZN0VSUDJiQTlTSTNUTmtjOS0zQWNGYW1kYmhOd3VESVVadHdYWnZR?oc=5",
-      "source": "The Sun Nigeria",
-      "pubDate": "Sat, 02 Jan 2027 00:00:00 GMT",
-      "category": "Armed Conflict"
-    },
-    {
-      "title": "New Year hope for widows, children of  fallen policemen as YASA offers 70 scholarships",
-      "link": "https://www.vanguardngr.com/2027/01/new-year-hope-for-widows-children-of-fallen-policemen-as-yasa-offers-70-scholarships/",
-      "source": "Oboh",
-      "pubDate": "Fri, 01 Jan 2027 23:43:00 +0000",
-      "category": "Law Enforcement"
-    },
-    {
-      "title": "Election: Kalu warns against violence says Nigeria will remain one",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzMxLVhKOUlDN0JlZTE4RXdHLUhmbmJhaTREU0VlR1lzYm9NSFVBYlhoWThvNEw4SmpYakJad2gtZlg4WnJwWUwtN2tFVFZyNS05NWM5YzdWUVRiVUs2LWNtTWFkSlpZejROamtKV0F0ano4cE10SEM2UWJBSDdmb0g0YXlrVUdNNlBPajQ5Tk1pZFFOalZvdjJjc3ozRk94RVQzZ2Zn?oc=5",
-      "source": "Daily Post Nigeria",
-      "pubDate": "Fri, 01 Jan 2027 21:36:00 GMT",
       "category": "Armed Conflict"
     },
     {
@@ -70,45 +154,10 @@
       "category": "Military/Security Operations"
     },
     {
-      "title": "UK pulls diplomatic staff from Iran on security grounds",
-      "link": "https://www.vanguardngr.com/2027/01/uk-pulls-diplomatic-staff-from-iran-on-security-grounds/",
-      "source": "Henry Oduah",
-      "pubDate": "Fri, 01 Jan 2027 20:25:11 +0000",
-      "category": "Security News"
-    },
-    {
-      "title": "Plane Crash: Lawal mourns four XEJet crew members",
-      "link": "https://www.vanguardngr.com/2027/01/plane-crash-lawal-mourns-four-xejet-crew-members/",
-      "source": "Nwafor",
-      "pubDate": "Fri, 01 Jan 2027 20:17:32 +0000",
-      "category": "Traffic"
-    },
-    {
-      "title": "Tinubu wants peaceful, violence-free polls – Gbajabiamila",
-      "link": "https://www.vanguardngr.com/2027/01/2027-tinubu-wants-peaceful-violence-free-polls-gbajabiamila-2/",
-      "source": "Nwafor",
-      "pubDate": "Fri, 01 Jan 2027 20:13:33 +0000",
-      "category": "Armed Conflict"
-    },
-    {
-      "title": "Nigerians Reject Tinubu's 'Scandalous' Recall of UN Envoy Who Condemned US Attack on Cuba",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS3FzSVh2SDRXTWJUa0I1VExBX2d5TlJjWmNDOExiSWRuMVJPR2t4M2RrTnEzaFdCOXFMWjZpaloyanM1emptZFQxNmNpZHQ5T002dWZPS1V2WmNzakJiaWZTTjF3M0NtWWs0UktoSDk0MTVPUGpYQzRUQVM1aWxSSlN4Z1ZQYkRxNWxwd3FsUndMM21TZjJSQ1N4NW91RUdpc1F3S0dPSWwxWllqY0Jn?oc=5",
-      "source": "FIJ NG",
-      "pubDate": "Fri, 01 Jan 2027 18:31:16 GMT",
-      "category": "Armed Conflict"
-    },
-    {
       "title": "Tinubu Says Nigeria Has Turned the Corner, Promising Prosperity, Security and Tax Relief in 2027",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGNIdTN2S1N4MnRWdnpZbVh0V1BJSGRfVVktRTF3d1ZvdEIwSzY4anZTam15ZEdnRk5Bc2JYMGlSQS1MYno1TTlTbW0yUkF5eVVLQ2F5UENZQjU3dDJQLVM3OE1QdGR2YTVQWWtfeV9zb2UxZkowbWc3eWN6c3NkRGF5MjVNSmJvSFh5SjVjYXMwdjdIbzl5aEJrVi16LTVyNmo2MXNaUnJYTXRMUTRCckcwTVVXUy03Nmc?oc=5",
       "source": "Nigerian Democratic Report",
       "pubDate": "Fri, 01 Jan 2027 18:30:36 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "The Mahmid Arab: Nigeria’s Test of Border Security and State Responsibility By Crispin Oduobuk",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SMFlranVLXzRQSG9OMDAzU0VIRTNyT05QcHJiZlcwQXY4UHRfMmlhdnlrZFd2bExJOXYwb3M5M2puZFBRbkJRblo1MUlJTVYyMGozMjVGQ2dUYTRMX3BwOHlZUmVKVHFGM2c?oc=5",
-      "source": "PRNigeria News",
-      "pubDate": "Fri, 01 Jan 2027 18:09:24 GMT",
       "category": "Security News"
     },
     {
@@ -124,13 +173,6 @@
       "source": "PRNigeria News",
       "pubDate": "Fri, 01 Jan 2027 15:12:42 GMT",
       "category": "Security News"
-    },
-    {
-      "title": "Nigeria At Crossroads, Needs Urgent Reset – APM",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUXAzbDNzbXphLTFoT1UydDVIbHd3MWMyMlRTUldjeEN1MWlmVzk3dUJNX2V2X0N4RVpTdHhlS2lDRU03Y0haTUU0Y2VxX2d0Y0I3OHRZQWFyelpkUzNyZkoydVhxd3hTWHNBbFdrOXlyZXkyQXc?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "pubDate": "Fri, 01 Jan 2027 14:09:05 GMT",
-      "category": "Traffic"
     },
     {
       "title": "New Year Message: We’ll Lower Food Prices, Improve Security — Tinubu",
@@ -210,13 +252,6 @@
       "category": "Security News"
     },
     {
-      "title": "Tinubu Recalls Nigeria’s UN Envoy Jimoh Ibrahim Over ‘Unauthorised’ Condemnation Of US Military Attack On Cuba",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZWNudzJLanBuSU16M21VVlVxaDdpODVaUGdUT2hYQnZCRHBoTWhKQmxxbHMwaWVoQkRPUlpGVjBMMVpwSU9LV21kUF8tUnRaRXJ2RTgzVHNLc2dseHB3MDViT29PVWF6bE9BbnFENTRrQ0paZ01JX1ZCcTItVy1XN2VjXzhIVGtPaWFkbF91T1FjTW5DVExDYnVkdmNOZEk1dEFWYTd1dEhnVjkySjRWSkxidnFBNU1WLVQ4?oc=5",
-      "source": "Sahara Reporters",
-      "pubDate": "Fri, 01 Jan 2027 00:13:21 GMT",
-      "category": "Armed Conflict"
-    },
-    {
       "title": "UPDATED: Nigeria recalls its UN ambassador after he condemned US attack on Cuba",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLWNWUWVHc3NTX2JoSndEazU4VzRKcV9JRXNMd2gzT1lxbU1CdnhmZEp1XzFrOTBrU2J6Zzc2OHVnbkVqUnZKSWs1ZGFFdXJVRG9tMnY2UGpaWHFaM2dPLVIxNlVSV3ZkQ2d4UjhoTnRRempQMXVFTWFteTFwdzFuOXBpRFlzRVVYc2paa0cwbVk0bUxLNlZlN0tWTHlkYVNBVFFpeUhFV1BxSzQwcUo1VG50Rzl4LWp5T1R4cl9KaTJDSGhoNi1vNFpZb0cwLW1YVXc?oc=5",
       "source": "Premium Times Nigeria",
@@ -252,11 +287,11 @@
       "category": "Security News"
     },
     {
-      "title": "Nigeria Decries US Military Action Against Cuba, Pledges Diplomatic Support for Havana",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVk4wQ1JRaENDYkdwdU1lSkZMRl9zZk9FRmJRV2Z6UFp1SWtaT01zejEwakdFdHRNSVdqbExzcUxPNXRGcjBtS1VIWklzVTRVTDJCS2NZak1TeGsxNWkzSi1SaEJsbk1uemQtY2ZwZFZLNG5qYW4ySTFTZHJiUlBKM051alRKYlJXYUlfMGpPSjZ1NVl6REszU0p1Si02YWxJSUNJWVdrYkdlR0JxYUZJNXpzcW9yZnVnWUJxZGp4elo4QTQ?oc=5",
-      "source": "THISDAYLIVE",
-      "pubDate": "Thu, 31 Dec 2026 18:42:22 GMT",
-      "category": "Security News"
+      "title": "Military Pledges Operational Readiness, Neutrality Ahead Of 2027 Elections",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWlKUDBHRm8yQjRFT2dLNWRSSTJYc3JrRXlNcEZWX0tZQXZnbWc3YUMxUGtjeDJlMWRIS2hncjU2MGlhNXl2aE8welplRld5ZGU3bWcydlA5X3FuVWI5WlVkN2lFOUpaaWZTdlEwbzA0UjRsSW9xaHUxbGwtSzg0SmtuUjlYblE5TFkxd0dPMjNOT3ctQ0t2UA?oc=5",
+      "source": "News Agency of Nigeria",
+      "pubDate": "Thu, 31 Dec 2026 18:32:56 GMT",
+      "category": "Military/Security Operations"
     },
     {
       "title": "DHQ Defends Nigeria’s Security Record Against International Rankings",
@@ -264,13 +299,6 @@
       "source": "PRNigeria News",
       "pubDate": "Thu, 31 Dec 2026 18:26:26 GMT",
       "category": "Security News"
-    },
-    {
-      "title": "Heightened Vigilance Urged in Zangon Kataf and Kaura LGAs Following Deadly Police Checkpoint Attack",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObzhKQ0dRdTFNQk96TDVldDkwTzFJRVZPT1B3U3JSdXFGZG5fTk8yenJma3V1bVd4Nkx3V1FjdG13Q1FDY1hJNHpNZ3BXQndLNVVHZ0RqS284UGxIQ3VGODVaN0M4M1Z6Y05KMVJJNVBZcEZBWXNDdXBqTGItQWxSdG1DTXBGdkhMS0J2UUt6ZWtNa3dFVHJxTEo4Zld1dVREM1pLZm1zSzM2elRsTUhudWJ1UFJJdjRIMC0wWjAwbEVzc1NhYUVaT0tVdHp5QQ?oc=5",
-      "source": "Truth Nigeria",
-      "pubDate": "Thu, 31 Dec 2026 18:14:54 GMT",
-      "category": "Armed Conflict"
     },
     {
       "title": "U.S. issues security alert to Americans travelling to Caribbean",
@@ -333,34 +361,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVQtZXB0ODZaV2lIRUpaSUQyUlM1NF96VWpTWU55QlFWUUFLUV94VDZxS3dkVndxdmc1aVJMZm42Z3hFZTBHajV6WDhnajZUZVVYZUdYY3NWUlh6SENoek1DZm5QTGxPRFl4eUdSVC1uYnVPTGhqWmlrVHlTT2ZaZ2RJb21XNlc4a212ZnhMUEdHY2dmNnfSAZsBQVVfeXFMTTZ2SW9Dd3dDaFZxQjQyektKR1VxVWxubVpjV29RLTQ1dl9HSFFKSmNWbUtGYko1aDlmMnRzTDNrWnVQNGZFMVdqNWhwNXVQWS1iOTliQnROLVhQa1NmU3F6SzB5NXZLWVpvbXBOYy13UmdwMmdqdzlXREJwb3hFMUZSWFFLTkRvckxITWZqRmpPY0VWckRCejFPM0E?oc=5",
       "source": "Vanguard News",
       "pubDate": "Thu, 31 Dec 2026 07:45:16 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "Nigeria targets UN Security Council seat- Jimoh",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkd6dVhWNG5vX0llUEo2bF9KWndmYTlfY0ZIT21qcVNsQS1OMkVtTzlOMnh5NHhzNEhXUnVBMzE2SWJic1I5ZmQ1V096elgyTEdPYkp4dXdqRE02cmVuNW1UYjBybEo2Q0I2ZVdqZUZlMjZ3RkpOV182SEpsR0NwQm9VT2FOdmtSNlRibg?oc=5",
-      "source": "PM News Nigeria",
-      "pubDate": "Thu, 31 Dec 2026 06:13:36 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "FAAN’s V-Pass Rollout Faces Security, Privacy Pushback",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQektkejdIWUpsVnNpR2sxZkxmRGFRZjY0S0JtalBrUXRhMmpON3lQaDhEa3RwUzFPRW5QYnlvblR3UlUyRFE1MG1BSmpqWmd5dW9ISHAtYm5CRFVHeC1JNFJCaUxXNWJCUUFQTHhaZ2hKeUZLczRuaU83d1BsUXFCWnhn?oc=5",
-      "source": "Independent Newspaper Nigeria",
-      "pubDate": "Thu, 31 Dec 2026 05:46:46 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "Beyond state policing: The future of Nigeria’s private security industry",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFI4VnhsVUZIaVozWFA0Q3JEWVp3aWdLQml3Sl9OSEZydjN0WlBhVWZNWVdfVVk5MlBFQmx0V3dnb2pWRE0teWFxQjBNNms5RUd2TTVSYVc4TzFTeEk1NHFTWGdnVnB4bmFMTThDcDVwOUkzYVFSU1lMTmx4czJQaU9EMFhwX1BnV19mbTF4YjVINzRPZlhINExYZ2ZSVm52Y3lTaVZvSzJGT0Y2UzI0?oc=5",
-      "source": "Business News Nigeria",
-      "pubDate": "Thu, 31 Dec 2026 05:26:15 GMT",
-      "category": "Security News"
-    },
-    {
-      "title": "Ahead of schools’ reopening, NSCDC trains 40 Lagos safety officers on threat assessment",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1l3UjRYY1ZBN1pMZHZFV1NMa01UT3U5cXQ0b1doYklSY25YbDdzVkp6bTNxaUNrOHNQazBDMVBlaEEtRk5lRi1EM25zTzRPTzNEYlQ2dmtYVG5yYTFWZjlOQ1NucE9meEZNWlBoc3YwbVRmaE9LWUdVanJJOFhZQ3g1Ti1IQm1IR3dTZXYtQWhFaHdSNXlJdmdzaFZuNDdIZk5uOVRYOVplbHJtaG9NUjFBZFp2SVMwX016NGtJelNMNW8?oc=5",
-      "source": "The Guardian Nigeria News",
-      "pubDate": "Thu, 31 Dec 2026 03:22:16 GMT",
       "category": "Security News"
     }
   ]
